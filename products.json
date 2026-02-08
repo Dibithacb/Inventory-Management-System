@@ -1,0 +1,26 @@
+[
+  {
+    "productId": 1,
+    "productName": "veg Rolls",
+    "description": "Preferred by Both Vegetarains and Non Vegetarians",
+    "Stock": true
+  },
+  {
+    "productId": 2,
+    "productName": "Chicken",
+    "description": "Preferred by Non vegetarians",
+    "Stock": true
+  },
+  {
+    "productId": 4,
+    "productName": "Fried Rice",
+    "description": "Comes under Main Course",
+    "Stock": false
+  },
+  {
+    "productId": 5,
+    "productName": "Paneer",
+    "description": "Preferred by Both Vegetarains and Non Vegetarians",
+    "Stock": true
+  }
+]
